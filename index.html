@@ -1,0 +1,197 @@
+$<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full HELB Application Form</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f0f8f0; margin: 0; padding: 15px; }
+    .form-container { max-width: 750px; margin: auto; background: white; border-radius: 15px; padding: 25px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+    .header { text-align: center; padding: 20px; background: linear-gradient(to right, #00b140, #004d00); color: white; border-radius: 10px; }
+    h2 { color: #006400; margin-top: 30px; border-bottom: 2px solid #00b140; padding-bottom: 8px; }
+    label { display: block; margin: 12px 0 6px; font-weight: bold; }
+    input, select, textarea { width: 100%; padding: 12px; margin-bottom: 12px; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; }
+    .radio-group { display: flex; gap: 20px; margin: 10px 0; }
+    .btn { background: #00b140; color: white; padding: 16px; font-size: 18px; border: none; border-radius: 8px; width: 100%; margin-top: 30px; cursor: pointer; }
+    .btn:hover { background: #008000; }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <div class="header">
+      <h1>FULL HELB APPLICATION FORM</h1>
+      <p>2026/2027</p>
+    </div>
+
+    <form id="fullForm">
+
+      <!-- First Step -->
+      <h2>A. FIRST STEP</h2>
+      <label>First Name as per ID or KCSE Registration *</label>
+      <input type="text" required>
+
+      <label>ID Number OR KCSE Index Number *</label>
+      <input type="text" required>
+
+      <label>Active Email Address *</label>
+      <input type="email" required>
+
+      <label>Active Phone Number (Registered under your name) *</label>
+      <input type="tel" required>
+
+      <label>Level of Study *</label>
+      <select required>
+        <option value="">Select Level</option>
+        <option>Artisan</option>
+        <option>Certificate (Level 5)</option>
+        <option>Diploma (Level 6)</option>
+        <option>Degree</option>
+      </select>
+
+      <!-- Bio Data -->
+      <h2>A. PERSONAL INFORMATION - BIO DATA</h2>
+      <label>Full Name *</label>
+      <input type="text" required>
+
+      <label>Date of Birth *</label>
+      <input type="date" required>
+
+      <label>KRA PIN</label>
+      <input type="text">
+
+      <label>Marital Status</label>
+      <select>
+        <option>Single</option>
+        <option>Married</option>
+        <option>Engaged</option>
+      </select>
+
+      <label>Gender *</label>
+      <div class="radio-group">
+        <label><input type="radio" name="gender" value="Male" required> Male</label>
+        <label><input type="radio" name="gender" value="Female"> Female</label>
+      </div>
+
+      <label>Religion</label>
+      <input type="text">
+
+      <label>Tribe</label>
+      <input type="text">
+
+      <label>Are you a Person with Disability?</label>
+      <div class="radio-group">
+        <label><input type="radio" name="disability" value="Yes"> Yes</label>
+        <label><input type="radio" name="disability" value="No" checked> No</label>
+      </div>
+      <label>Disability Registration Number (if Yes)</label>
+      <input type="text">
+
+      <!-- Permanent Residence -->
+      <h2>PERMANENT RESIDENCE (AS INDICATED ON ID)</h2>
+      <label>P.O Box</label><input type="text">
+      <label>Postal Code</label><input type="text">
+      <label>Town</label><input type="text">
+      <label>County</label><input type="text">
+      <label>Constituency</label><input type="text">
+      <label>Ward</label><input type="text">
+      <label>Division</label><input type="text">
+      <label>Location</label><input type="text">
+      <label>Sub-Location</label><input type="text">
+      <label>Village Name</label><input type="text">
+
+      <!-- Current Residence -->
+      <h2>B. CURRENT RESIDENCE</h2>
+      <label>Nearest Primary School</label><input type="text">
+      <label>Village Name</label><input type="text">
+      <label>Nearest Road</label><input type="text">
+      <label>Town/City</label><input type="text">
+      <label>County</label><input type="text">
+      <label>Constituency</label><input type="text">
+      <label>Ward</label><input type="text">
+      <label>Division</label><input type="text">
+      <label>Location</label><input type="text">
+      <label>Sub-Location</label><input type="text">
+
+      <!-- Education Background -->
+      <h2>C. EDUCATION BACKGROUND</h2>
+      <h3>Secondary School</h3>
+      <label>KCSE Index Number</label><input type="text">
+      <label>KCSE Exam Year</label><input type="text">
+      <label>County</label><input type="text">
+      <label>Village</label><input type="text">
+      <label>Number of Siblings in Secondary School</label><input type="text">
+      <label>Who Paid Secondary Fees?</label><input type="text">
+
+      <h3>Primary School</h3>
+      <label>KCPE Index Number</label><input type="text">
+      <label>KCPE Exam Year</label><input type="text">
+      <label>Number of Siblings in Primary School</label><input type="text">
+      <label>Who Paid Primary Fees?</label><input type="text">
+
+      <!-- Parent's Details -->
+      <h2>E. PARENT'S DETAILS</h2>
+      <label>Type of Family</label>
+      <select>
+        <option value="">Select Type of Family</option>
+        <option>BOTH PARENTS ALIVE</option>
+        <option>ONE PARENT DECEASED</option>
+        <option>BOTH PARENTS DECEASED</option>
+        <option>RAISED BY SINGLE MOTHER</option>
+        <option>RAISED BY SINGLE FATHER</option>
+        <option>RAISED BY SINGLE MOTHER (DECEASED)</option>
+        <option>RAISED BY SINGLE FATHER (DECEASED)</option>
+        <option>RAISED BY GUARDIAN</option>
+        <option>RAISED IN A CHILDREN'S HOME</option>
+      </select>
+
+      <h3>MOTHER'S DETAILS</h3>
+      <label>Full Name (as per ID)</label><input type="text">
+      <label>ID Number</label><input type="text">
+      <label>Phone Number</label><input type="tel">
+      <label>Occupation</label><input type="text">
+
+      <h3>FATHER'S DETAILS</h3>
+      <label>Full Name (as per ID)</label><input type="text">
+      <label>ID Number</label><input type="text">
+      <label>Phone Number</label><input type="tel">
+      <label>Occupation</label><input type="text">
+
+      <button type="button" onclick="submitToWhatsApp()" class="btn">Click here to submit to WhatsApp</button>
+    </form>
+  </div>
+
+  <script>
+    function submitToWhatsApp() {
+      const form = document.getElementById('fullForm');
+      if (!form.checkValidity()) {
+        alert("Please fill all required fields");
+        return;
+      }
+
+      let msg = "*FULL HELB APPLICATION*%0A━━━━━━━━━━━━━━━━━━━━%0A%0A";
+
+      msg += "👤 *First Name:* " + form.elements[0].value + "%0A";
+      msg += "🆔 *ID/KCSE:* " + form.elements[1].value + "%0A";
+      msg += "📧 *Email:* " + form.elements[2].value + "%0A";
+      msg += "📱 *Phone:* " + form.elements[3].value + "%0A";
+      msg += "📚 *Level:* " + form.elements[4].value + "%0A%0A";
+
+      msg += "👤 *Full Name:* " + form.elements[5].value + "%0A";
+      msg += "🎂 *DOB:* " + form.elements[6].value + "%0A";
+      msg += "⚧ *Gender:* " + (form.querySelector('input[name="gender"]:checked')?.value || "N/A") + "%0A%0A";
+
+      msg += "🏠 *Permanent Residence* → Village: " + form.elements[15].value + "%0A";
+      msg += "🏡 *Current Residence* → Village: " + form.elements[25].value + "%0A%0A";
+
+      msg += "👪 *Family Type:* " + form.elements[35].value + "%0A";
+      msg += "👩 *Mother:* " + form.elements[36].value + "%0A";
+      msg += "👨 *Father:* " + form.elements[40].value + "%0A";
+
+      msg += "%0A━━━━━━━━━━━━━━━━━━━━%0A";
+      msg += "Prepared by: Eddy (0741718267)";
+
+      window.open(`https://wa.me/254741718267?text=${msg}`, '_blank');
+    }
+  </script>
+</body>
+</html>
